@@ -1,0 +1,35 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ===== Virtual Environments =====
+venv/
+env/
+.venv/
+
+# ===== Streamlit Secrets =====
+.streamlit/secrets.toml
+
+# ===== Windows OS =====
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ===== macOS (safe to keep) =====
+.DS_Store
+
+# ===== IDEs / Editors =====
+.vscode/
+.idea/
+*.swp
+
+# ===== Logs =====
+*.log
+
+# ===== Test / Coverage =====
+.pytest_cache/
+.coverage
+htmlcov/
